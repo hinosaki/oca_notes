@@ -71,7 +71,7 @@ But it's possibile to put two classes in the same file:
 1: public class Animal {
 2:   private String name;
 3: }
-4:   class Animal2 {
+4: class Animal2 {
 5: }
 ```
 
