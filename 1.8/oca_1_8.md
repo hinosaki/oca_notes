@@ -25,13 +25,13 @@ check at this code:
 
 ```java
 1: public class Animal {
-2: String name;
-3: public String getName() {
-4: return name;
-5: }
-6: public void setName(String newName) {
-7: name = newName;
-8: }
+2:   String name;
+3:   public String getName() {
+4:     return name;
+5:   }
+6:   public void setName(String newName) {
+7:     name = newName;
+8:   }
 9: }
 ```
 *void* non value is returned  
