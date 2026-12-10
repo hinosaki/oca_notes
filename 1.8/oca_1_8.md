@@ -21,6 +21,20 @@ public class Animal {
 
 ```
 
+check at this code:
+
+```java
+public class Animal {
+  String name;
+  public String getName() {
+    return name;
+  }
+
+  public void setName(String newName) {
+    name = newName;
+  }
+}
+```
 
 
 
