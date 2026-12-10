@@ -75,6 +75,9 @@ But it's possibile to put two classes in the same file:
 5: }
 ```
 
+If you are using a public class its filename must be the same of class name.  
+
+
 
 
 
