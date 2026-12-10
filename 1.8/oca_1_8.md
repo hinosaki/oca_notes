@@ -60,8 +60,20 @@ be careful to this error:
 /*
 * /* some_text */
 */
+
 ```
 
+Usually a java class has its own file and the filename's name is the same of the class' filename.  
+The visibility of the class is *public* and can be called by everybody.  
+But it's possibile to put two classes in the same file:  
+
+```java
+1: public class Animal {
+2:   private String name;
+3: }
+4:   class Animal2 {
+5: }
+```
 
 
 
