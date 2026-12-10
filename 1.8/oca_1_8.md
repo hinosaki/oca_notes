@@ -35,7 +35,8 @@ check at this code:
 9: }
 ```
 *void* non value is returned  
-values passed to the method are called *parameters*
+values passed to the method are called *parameters*  
+the full declaration of a method is called "method signature"  
 
 
 
