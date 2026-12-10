@@ -34,6 +34,8 @@ check at this code:
 8: }
 9: }
 ```
+*void* non value is returned  
+values passed to the method are called *parameters*
 
 
 
