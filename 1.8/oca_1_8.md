@@ -36,7 +36,34 @@ check at this code:
 ```
 *void* non value is returned  
 values passed to the method are called *parameters*  
-the full declaration of a method is called "method signature"  
+the full declaration of a method is called *method signature*  
+
+**Comments**
+
+```java
+\\ This is a comment
+
+multiline comment using Javadoc format
+
+/**
+* line1
+* line2
+* @author author_name
+*/
+
+```
+
+
+be careful to this error:
+
+```java
+/*
+* /* some_text */
+*/
+```
+
+
+
 
 
 
