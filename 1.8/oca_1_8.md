@@ -5,7 +5,7 @@
 
 
 # Java building blocks
-A *class* is essentialy a building block of code.
+A *class* is essentialy a building block of code.  
 An *object* is a runtime instance of a class in memory.
 text2
 
