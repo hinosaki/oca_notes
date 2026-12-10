@@ -24,16 +24,15 @@ public class Animal {
 check at this code:
 
 ```java
-public class Animal {
-  String name;
-  public String getName() {
-    return name;
-  }
-
-  public void setName(String newName) {
-    name = newName;
-  }
-}
+1: public class Animal {
+2: String name;
+3: public String getName() {
+4: return name;
+5: }
+6: public void setName(String newName) {
+7: name = newName;
+8: }
+9: }
 ```
 
 
