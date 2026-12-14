@@ -1,4 +1,4 @@
-[An 8-month (32-week) study plan allows for a deep, stress-free mastery of the OCA: Oracle Certified Associate Java SE 8 Programmer I Study Guide (Exam 1Z0-808)] (https://www.google.com/search?kgmid=%2Fg%2F11h9m4xg2f&q=create+a+8+months+studyplan+using+the+book+OCA%3A+Oracle+Certified+Associate+Java+SE+8+Programmer+I+Study+Guide+%28Exam+1Z0-808%29+week+by+week+oca%3A+oracle+certified+associate+java+se+8+programmer+i+study+guide+%28exam+1z0-808%29) by Jeanne Boyarsky and Scott Selikoff.
+[An 8-month (32-week) study plan allows for a deep, stress-free mastery of the OCA: Oracle Certified Associate Java SE 8 Programmer I Study Guide (Exam 1Z0-808)](https://www.google.com/search?kgmid=%2Fg%2F11h9m4xg2f&q=create+a+8+months+studyplan+using+the+book+OCA%3A+Oracle+Certified+Associate+Java+SE+8+Programmer+I+Study+Guide+%28Exam+1Z0-808%29+week+by+week+oca%3A+oracle+certified+associate+java+se+8+programmer+i+study+guide+%28exam+1z0-808%29) by Jeanne Boyarsky and Scott Selikoff.
   
   
 Since the book consists of 6 chapters, this extended timeline gives you plenty of room to code every example from scratch, memorize compiler tricks, and take multiple full-length practice exams. [1] (https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html)
@@ -17,9 +17,12 @@ Month 1: Chapter 1 – Java Building Blocks
   
 • Week 1: Read the Introduction and take the Assessment Test. Review your score (don't worry if it's low—it's a baseline).
   Read Chapter 1: Java Class Structure, Writing a main() Method, and Packages/Imports. 
-  [1] (https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/), 
-  [2] (https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
-• Week 2: Read Creating Objects, Object References vs. Primitives, and Declaring/Initializing Variables. Practice compiling and running .java files via the command line (javac and java) without an IDE. [1] (https://www.youtube.com/watch?v=eg6IJPinPus&t=1), [2] (https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf), [3] (https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)
+  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/), 
+  [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
+• Week 2: Read Creating Objects, Object References vs. Primitives, and Declaring/Initializing Variables. Practice compiling and running .java files via the command line (javac and java) without an IDE. 
+  [1](https://www.youtube.com/watch?v=eg6IJPinPus&t=1), 
+  [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf), 
+  [3](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)
 • Week 3: Read Default Initialization, Variable Scope, Ordering Elements in a Class, and Destroying Objects (Garbage Collection). Memorize the exact order of initialization (static, instance, constructor). [1] (https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/), [2] (https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
 • Week 4: Complete the Chapter 1 Review Questions. Write out explanations for every wrong answer and code tricky snippets in a plain text editor to see compiler errors firsthand. [1] (https://www.youtube.com/watch?v=eg6IJPinPus&t=1), [2] (https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/), [3] (https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
 
