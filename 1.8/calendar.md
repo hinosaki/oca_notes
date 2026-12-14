@@ -16,9 +16,9 @@ Phase 3: Review & Mock Exams Weeks 25–32 Full Book & Practice Tests Build exam
 Month 1: Chapter 1 – Java Building Blocks  
   
 • Week 1: Read the Introduction and take the Assessment Test. Review your score (don't worry if it's low—it's a baseline).
-  Read Chapter 1: Java Class Structure, Writing a main() Method, and Packages/Imports. 
-  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/), 
-  [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
+  Read Chapter 1: Java Class Structure, Writing a main() Method, and Packages/Imports.   
+  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)   
+  [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)  
 • Week 2: Read Creating Objects, Object References vs. Primitives, and Declaring/Initializing Variables. Practice compiling and running .java files via the command line (javac and java) without an IDE. 
   [1](https://www.youtube.com/watch?v=eg6IJPinPus&t=1), 
   [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf), 
