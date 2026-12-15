@@ -74,7 +74,7 @@ Month 6: Chapter 6 – Exceptions
 * Week 22: Read Recognizing Common Exception Types (memorize which exceptions are runtime vs. checked vs. JVM errors) and Calling Methods That Throw Exceptions (subclasses overriding methods with exceptions).  
 * Week 23: Complete the Chapter 6 Review Questions. Review all Exam Essentials from Chapters 4, 5, and 6.  
 * Week 24: Mid-Point Consolidation. Re-take all chapter review questions from Chapters 1–6 without looking at your notes. Aim for 85%+ accuracy on every chapter.  
-  [1](https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html)  
+  [1](https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html) 
   [2](https://www.youtube.com/watch?v=eg6IJPinPus&t=1)
   
 Phase 3: Review, Practice Exams & Final Prep (Weeks 25–32)
@@ -85,9 +85,9 @@ Month 7: Deep Review & Sybex Online Test Bank
 * Week 26: Take Practice Exam 1 under strict timed conditions (150 minutes, no IDE, no notes). Spend the rest of the week thoroughly analyzing every single question—even the ones you guessed right.  
 * Week 27: Targeted weak-area study. Re-read sections of the book corresponding to your lowest-scoring objectives from Practice Exam 1 and write small test programs to verify edge cases.  
 * Week 28: Take Practice Exam 2 under timed conditions. Log every mistake in an "Error Journal" categorized by topic (e.g., Compiler Rules, String Pool, Polymorphism).  
-  [1](https://www.wiley.com/en-ae/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1z0-808-p-9781118957424)  
-  [2](https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html)  
-  [3](https://www.youtube.com/watch?v=eg6IJPinPus&t=1)  
+  [1](https://www.wiley.com/en-ae/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1z0-808-p-9781118957424) 
+  [2](https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html) 
+  [3](https://www.youtube.com/watch?v=eg6IJPinPus&t=1) 
   [4](https://www.youtube.com/watch?v=0v4V06VPZWU&t=19)  
   
 Month 8: Final Polish & Exam Readiness
@@ -96,7 +96,7 @@ Month 8: Final Polish & Exam Readiness
 * Week 30: Schedule your official 1Z0-808 exam through Oracle University. Do rapid-fire drills on your weakest topics (commonly: Lambda syntax, LocalDateTime immutability, ArrayList methods, and try-catch-finally flow).  
 * Week 31: Final full-book skim: read only the Summary and Exam Essentials sections at the end of all 6 chapters. Re-do any flagged questions from your practice exams.  
 * Week 32: Light review only—go through your Error Journal and flashcards for 30–45 minutes a day. Rest your mind the day before the test, and take your exam!  
-  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)  
+  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/) 
   [2](https://www.youtube.com/watch?v=eg6IJPinPus&t=1)  
 
 ------------------------------------------------------------------------------------------------------------------
