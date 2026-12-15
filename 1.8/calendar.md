@@ -1,7 +1,8 @@
 [An 8-month (32-week) study plan allows for a deep, stress-free mastery of the OCA: Oracle Certified Associate Java SE 8 Programmer I Study Guide (Exam 1Z0-808)](https://www.google.com/search?kgmid=%2Fg%2F11h9m4xg2f&q=create+a+8+months+studyplan+using+the+book+OCA%3A+Oracle+Certified+Associate+Java+SE+8+Programmer+I+Study+Guide+%28Exam+1Z0-808%29+week+by+week+oca%3A+oracle+certified+associate+java+se+8+programmer+i+study+guide+%28exam+1z0-808%29) by Jeanne Boyarsky and Scott Selikoff.
   
   
-Since the book consists of 6 chapters, this extended timeline gives you plenty of room to code every example from scratch, memorize compiler tricks, and take multiple full-length practice exams. [1] (https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html)
+Since the book consists of 6 chapters, this extended timeline gives you plenty of room to code every example from scratch, memorize compiler tricks, and take multiple full-length practice exams.   
+[1](https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html)
 
     
 **Study Plan Overview**
