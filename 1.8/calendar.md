@@ -115,9 +115,7 @@ Ch. 5: Class Design Ch. 7: Inheritance Week 20
 Ch. 6: Exceptions Ch. 8: Handling Exceptions Week 23  
 Full Review & Mock Exams Ch. 10: OCA Practice Exam + Online Test Bank Weeks 25–32  
   
-  
 Phase 1: Core Foundations (Weeks 1–12)
-  
   
 Month 1: Java Building Blocks & Data Types
   
@@ -142,7 +140,7 @@ Month 3: Core Java APIs & Arrays
   
 **Phase 2: OOP & Exceptions (Weeks 13–24)**
   
-Month 4: Methods, Encapsulation & Lambdas
+Month 4: Methods, Encapsulation & Lambdas  
   
 • Week 13: Read Study Guide Ch. 4 (Designing Methods and Varargs).  
 • Week 14: Read Study Guide Ch. 4 (Access Modifiers and static Keyword).  
@@ -178,11 +176,11 @@ Register both books on the Wiley Efficient Learning Portal to unlock the interac
 
 ------------------------------------------------------------------------------------------------------
 **DAILY**
-
+  
 A 60-to-75-minute daily study routine (5–6 days a week) balances active reading, command-line coding, and timed practice questions without causing burnout over an 8-month timeline. Because the routine shifts as you move from learning concepts to taking full mock exams, split your weekly schedule into two distinct modes: Learning Weeks (Weeks 1–24) and Exam Prep Weeks (Weeks 25–32).
-
-Mode 1: Learning Weeks (Weeks 1–24)
-
+  
+Mode 1: Learning Weeks (Weeks 1–24)  
+  
 During the first six months, your goal is to understand compiler rules and build muscle memory without relying on an IDE's auto-complete.
   
 Monday – Thursday: Concept & Command-Line Days (60 mins/day)
@@ -196,101 +194,97 @@ Friday: Chapter Review Day (60–75 mins)
   
 • Minutes 0–35 | Study Guide Review Questions: Complete the end-of-chapter questions (or half of them, depending on the week) under exam-like conditions—no computer, no notes, and scratch paper only for tracing loops and memory references.  
 • Minutes 35–60 | Grading & Error Logging: Check your answers. For every missed or guessed question, write the concept, why your answer failed, and the exact rule in your Error Journal.  
-
-Saturday: Practice Tests Integration Day (75 mins)
-
+  
+Saturday: Practice Tests Integration Day (75 mins)  
+  
 • Minutes 0–45 | Objective Practice Questions: Complete the assigned chapter in the Java SE 8 Programmer Practice Tests book (usually 40–60 questions). Pace yourself at roughly 1.5–2 minutes per question.
 • Minutes 45–75 | Deep Analysis: Review the answer explanations in the back of the book. Test any confusing code snippets in your terminal to confirm why they fail to compile.
-
-Sunday: Rest Day
-
+  
+Sunday: Rest Day  
+  
 • Take the day completely off to let concepts consolidate. (Optional: 10 minutes of casual flashcard review).
-
-Mode 2: Exam Prep Weeks (Weeks 25–32)
-
-In the final two months, shift from learning new material to building test stamina and closing weak spots.
-
-Monday: Full-Length Mock Exam Day (150 mins)
-
-• Set a timer for 150 minutes and take one full 70-question mock exam (from Practice Tests Ch. 10 or the Wiley online test bank) in a single sitting.
-• Use only blank scratch paper and a pencil—just like the real Pearson VUE testing center.
-
-Tuesday – Wednesday: Exam Autopsy (60 mins/day)
-
-• Tuesday: Review questions 1–35 from Monday's exam. Read the explanation for every question, including the ones you got right by guessing. Log mistakes in your Error Journal.
-• Wednesday: Review questions 36–70 using the same process. Tally which of Oracle's 9 exam objectives cost you the most points.
-
-Thursday – Friday: Targeted Remediation (60 mins/day)
-
-• Minutes 0–30 | Re-Read Weak Spots: Go back to the Study Guide sections covering your lowest-scoring objectives from Monday's exam.
-• Minutes 30–60 | Custom Micro-Quizzes: Use the Wiley online test bank to generate a 15-to-20-question custom quiz focused strictly on those weak objectives.
-
-Saturday: Rapid-Fire Rules & API Drill (45–60 mins)
-
-• Review all entries added to your Error Journal that week.
-• Do a quick memory dump on scratch paper: write out all LocalDate/LocalTime methods, ArrayList vs. StringBuilder methods, access modifier tables, and checked vs. unchecked exceptions from memory.
-
-Sunday: Rest Day
-
-• Step away from Java completely to avoid mental fatigue.
-
-3 Daily Habits for 1Z0-808 Success
-
-• Trace code on paper first: Before running a tricky loop or inheritance snippet in the terminal, trace variable values line-by-line on paper. You won't have a compiler during the exam.
-• Never skip "Does not compile": Whenever a practice question has "Compilation fails" as an option, make that the very first thing you check before tracing logic.
-• Keep sessions consistent: Studying 60 minutes every weekday is far more effective for memorizing Java's edge cases than cramming for 5 hours once a week.
-If you'd like, let me know:
-• Whether you prefer studying in the morning, lunch break, or evening
-• Your current Java or programming experience
-I can also create a ready-to-use Error Journal template to track your missed questions.
-
+  
+Mode 2: Exam Prep Weeks (Weeks 25–32)  
+  
+In the final two months, shift from learning new material to building test stamina and closing weak spots.  
+  
+Monday: Full-Length Mock Exam Day (150 mins)  
+  
+• Set a timer for 150 minutes and take one full 70-question mock exam (from Practice Tests Ch. 10 or the Wiley online test bank) in a single sitting.  
+• Use only blank scratch paper and a pencil—just like the real Pearson VUE testing center.  
+  
+Tuesday – Wednesday: Exam Autopsy (60 mins/day)  
+  
+• Tuesday: Review questions 1–35 from Monday's exam. Read the explanation for every question, including the ones you got right by guessing. Log mistakes in your Error Journal.  
+• Wednesday: Review questions 36–70 using the same process. Tally which of Oracle's 9 exam objectives cost you the most points.  
+  
+Thursday – Friday: Targeted Remediation (60 mins/day)  
+  
+• Minutes 0–30 | Re-Read Weak Spots: Go back to the Study Guide sections covering your lowest-scoring objectives from Monday's exam.  
+• Minutes 30–60 | Custom Micro-Quizzes: Use the Wiley online test bank to generate a 15-to-20-question custom quiz focused strictly on those weak objectives.  
+  
+Saturday: Rapid-Fire Rules & API Drill (45–60 mins)  
+  
+• Review all entries added to your Error Journal that week.  
+• Do a quick memory dump on scratch paper: write out all LocalDate/LocalTime methods, ArrayList vs. StringBuilder methods, access modifier tables, and checked vs. unchecked exceptions from memory.  
+  
+Sunday: Rest Day  
+  
+• Step away from Java completely to avoid mental fatigue.  
+  
+3 Daily Habits for 1Z0-808 Success  
+  
+• Trace code on paper first: Before running a tricky loop or inheritance snippet in the terminal, trace variable values line-by-line on paper. You won't have a compiler during the exam.  
+• Never skip "Does not compile": Whenever a practice question has "Compilation fails" as an option, make that the very first thing you check before tracing logic.  
+• Keep sessions consistent: Studying 60 minutes every weekday is far more effective for memorizing Java's edge cases than cramming for 5 hours once a week.  
+If you'd like, let me know:  
+• Whether you prefer studying in the morning, lunch break, or evening  
+• Your current Java or programming experience  
+I can also create a ready-to-use Error Journal template to track your missed questions.  
+  
 -------------------------------------------------------------------------------------------------
-ERROR TRACKING Journal
-
+**ERROR TRACKING Journal**
+  
 Here is a clean, high-retention Error Journal Template tailored specifically for the 1Z0-808 (OCA Java SE 8) exam. You can copy-paste this into Notion, Excel/Google Sheets, Obsidian, or a physical notebook.
-Because the 1Z0-808 tests compiler edge cases rather than general coding ability, the template tracks why an answer failed (e.g., missed compiler error vs. runtime exception vs. misread loop trace) so you can spot patterns in your mistakes.
-
-1. Summary Tracker (Top of Your Journal)
-
-Keep a running tally at the top of your document to see which of Oracle's 9 exam objectives need the most attention during Weeks 25–32.
-
-Exam Objective Missed Count Common Trap / Personal Weak Spot
-1. Java Basics 0 e.g., package/import order, main() signatures
-2. Java Data Types 0 e.g., numeric promotion, wrapper autoboxing
-3. Operators & Decision Constructs 0 e.g., switch valid types, ++x vs. x++
-4. Creating & Using Arrays 0 e.g., 2D array initialization, Arrays.binarySearch()
-5. Loop Constructs 0 e.g., labeled break/continue, unreachable code
-6. Methods & Encapsulation 0 e.g., pass-by-value references, overloading order
-7. Inheritance 0 e.g., variable hiding vs. overriding, ClassCastException
-8. Handling Exceptions 0 e.g., finally overrides return, checked vs. unchecked
-9. Selected Classes from Java API 0 e.g., LocalDate immutability, String pool
-
-
-2. Error Log Table (Main Workspace)
-
-Log every question you miss—plus any question you got right only by guessing.
-
-Date Source & Q# Objective Error Type The Trap (What I Thought) The Rule (Why It Actually Happened) Re-Tested?
-MM/DD SG Ch.2 #14 3. Operators Compiler Error Thought switch accepted long variables. switch only supports byte, short, char, int, wrappers, String, and enum. [ ]
-MM/DD PT Ch.9 #22 9. Java API Logic / API Thought date.plusDays(5) modified date in place. LocalDate is immutable; must assign the return value (date = date.plusDays(5)). [ ]
-MM/DD PT Ch.7 #08 7. Inheritance Runtime Exception Thought casting parent reference to child compiled and ran fine. Compiles because types are related, but throws ClassCastException at runtime. [ ]
-
-
-3. Error Type Tags (Quick Reference)
-
-Use these four standardized tags in the Error Type column so you can filter your mistakes later:
-• Compiler Error: Missed a syntax rule, invalid type, unreachable code, or unhandled checked exception.
-• Runtime Exception: Code compiled, but threw NullPointerException, ClassCastException, IndexOutOfBoundsException, etc.
-• Logic / Trace: Miscounted a loop iteration, misread variable scope, or missed a post-increment (x++).
-• Misread Question: Rushed and missed words like "Which does NOT compile?" or "Choose two".
-
-4. How to Use It Each Week
-
-1. Keep explanations to one sentence: Write the exact Java rule in plain English, not a paragraph.
-2. Code the trap: If an entry confuses you, type the 5-line snippet into a .java file and run javac to see the compiler message with your own eyes.
-3. Clear the [ ] Re-Tested? box: Every Saturday (or during Week 24 & Week 31), cover the "The Rule" column, read "The Trap", and recite the Java rule out loud. Check the box only after you get it right twice in a row.
-If you'd like, let me know:
-• Your preferred format (Notion, Excel/CSV, Markdown, or printable PDF)
-• Whether you want a pre-filled "Top 20 OCA Traps" cheat sheet to start your journal
-I can generate a downloadable file or ready-to-import table for you.
+Because the 1Z0-808 tests compiler edge cases rather than general coding ability, the template tracks why an answer failed (e.g., missed compiler error vs. runtime exception vs. misread loop trace) so you can spot patterns in your mistakes.  
+  
+1. Summary Tracker (Top of Your Journal)  
+  
+Keep a running tally at the top of your document to see which of Oracle's 9 exam objectives need the most attention during Weeks 25–32.  
+  
+Exam Objective Missed Count Common Trap / Personal Weak Spot  
+1. Java Basics 0 e.g., package/import order, main() signatures  
+2. Java Data Types 0 e.g., numeric promotion, wrapper autoboxing  
+3. Operators & Decision Constructs 0 e.g., switch valid types, ++x vs. x++  
+4. Creating & Using Arrays 0 e.g., 2D array initialization, Arrays.binarySearch()  
+5. Loop Constructs 0 e.g., labeled break/continue, unreachable code  
+6. Methods & Encapsulation 0 e.g., pass-by-value references, overloading order  
+7. Inheritance 0 e.g., variable hiding vs. overriding, ClassCastException  
+8. Handling Exceptions 0 e.g., finally overrides return, checked vs. unchecked  
+9. Selected Classes from Java API 0 e.g., LocalDate immutability, String pool  
+  
+  
+2. Error Log Table (Main Workspace)  
+  
+Log every question you miss—plus any question you got right only by guessing.  
+  
+Date Source & Q# Objective Error Type The Trap (What I Thought) The Rule (Why It Actually Happened) Re-Tested?  
+MM/DD SG Ch.2 #14 3. Operators Compiler Error Thought switch accepted long variables. switch only supports byte, short, char, int, wrappers, String, and enum. [ ]  
+MM/DD PT Ch.9 #22 9. Java API Logic / API Thought date.plusDays(5) modified date in place. LocalDate is immutable; must assign the return value (date = date.plusDays(5)). [ ]  
+MM/DD PT Ch.7 #08 7. Inheritance Runtime Exception Thought casting parent reference to child compiled and ran fine. Compiles because types are related, but throws ClassCastException at runtime. [ ]  
+  
+  
+3. Error Type Tags (Quick Reference)  
+  
+Use these four standardized tags in the Error Type column so you can filter your mistakes later:  
+• Compiler Error: Missed a syntax rule, invalid type, unreachable code, or unhandled checked exception.  
+• Runtime Exception: Code compiled, but threw NullPointerException, ClassCastException, IndexOutOfBoundsException, etc.  
+• Logic / Trace: Miscounted a loop iteration, misread variable scope, or missed a post-increment (x++).  
+• Misread Question: Rushed and missed words like "Which does NOT compile?" or "Choose two".  
+  
+4. How to Use It Each Week  
+  
+1. Keep explanations to one sentence: Write the exact Java rule in plain English, not a paragraph.  
+2. Code the trap: If an entry confuses you, type the 5-line snippet into a .java file and run javac to see the compiler message with your own eyes.  
+3. Clear the [ ] Re-Tested? box: Every Saturday (or during Week 24 & Week 31), cover the "The Rule" column, read "The Trap", and recite the Java rule out loud. Check the box only after you get it right twice in a row.  
 
