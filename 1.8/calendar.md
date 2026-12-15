@@ -18,18 +18,18 @@ Month 1: Chapter 1 – Java Building Blocks
   
 * Week 1: Read the Introduction and take the Assessment Test. Review your score (don't worry if it's low—it's a baseline).
   Read Chapter 1: Java Class Structure, Writing a main() Method, and Packages/Imports.  
-  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)  
+  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/) 
   [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)  
 * Week 2: Read Creating Objects, Object References vs. Primitives, and Declaring/Initializing Variables. Practice compiling and running .java files via the command line (javac and java) without an IDE.  
-  [1](https://www.youtube.com/watch?v=eg6IJPinPus&t=1)  
-  [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)  
-  [3](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)  
+  [1](https://www.youtube.com/watch?v=eg6IJPinPus&t=1) 
+  [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf) 
+  [3](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/) 
 * Week 3: Read Default Initialization, Variable Scope, Ordering Elements in a Class, and Destroying Objects (Garbage Collection). Memorize the exact order of initialization (static, instance, constructor).
   [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)  
   [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
 * Week 4: Complete the Chapter 1 Review Questions. Write out explanations for every wrong answer and code tricky snippets in a plain text editor to see compiler errors firsthand.  
-  [1](https://www.youtube.com/watch?v=eg6IJPinPus&t=1)  
-  [2](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)  
+  [1](https://www.youtube.com/watch?v=eg6IJPinPus&t=1) 
+  [2](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/) 
   [3](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
   
 Month 2: Chapter 2 – Operators and Statements
@@ -46,8 +46,8 @@ Month 3: Chapter 3 – Core Java APIs
 * Week 10: Read Understanding Equality (== vs. .equals()) and Understanding Java Arrays (declaration, initialization, sorting, searching, multidimensional arrays).  
 * Week 11: Read Understanding an ArrayList (autoboxing, wrapper classes, converting between arrays and lists) and Working with Dates and Times (LocalDate, LocalTime, LocalDateTime, Period, DateTimeFormatter).  
 * Week 12: Complete the Chapter 3 Review Questions. Create flashcards for all key methods of String, StringBuilder, ArrayList, and the Java 8 Date/Time API.  
-  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)  
-  [2](https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html)  
+  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/) 
+  [2](https://dokumen.pub/oca-oracle-certified-associate-java-se-8-programmer-i-study-guide-exam-1-study-guide-1z0808.html) 
   [3](https://www.youtube.com/watch?v=eg6IJPinPus&t=1)  
 
 **Phase 2: Object-Oriented Programming & Exceptions (Weeks 13–24)**
