@@ -25,7 +25,7 @@ Month 1: Chapter 1 – Java Building Blocks
   [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf) 
   [3](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/) 
 * Week 3: Read Default Initialization, Variable Scope, Ordering Elements in a Class, and Destroying Objects (Garbage Collection). Memorize the exact order of initialization (static, instance, constructor).
-  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/)  
+  [1](https://www.oreilly.com/library/view/oca-oracle-certified/9781118957424/) 
   [2](https://raw.githubusercontent.com/gopinathankm/Java-Training-2018/master/OCA-Oracle%20Certified%20Associate%20Java%20SE%208%20Programmer%20I%20Study%20Guide%20Exam%201Z0-808.pdf)
 * Week 4: Complete the Chapter 1 Review Questions. Write out explanations for every wrong answer and code tricky snippets in a plain text editor to see compiler errors firsthand.  
   [1](https://www.youtube.com/watch?v=eg6IJPinPus&t=1) 
