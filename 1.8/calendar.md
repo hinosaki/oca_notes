@@ -252,16 +252,16 @@ Because the 1Z0-808 tests compiler edge cases rather than general coding ability
   
 Keep a running tally at the top of your document to see which of Oracle's 9 exam objectives need the most attention during Weeks 25–32.  
   
-Exam Objective Missed Count Common Trap / Personal Weak Spot  
-1. Java Basics 0 e.g., package/import order, main() signatures  
-2. Java Data Types 0 e.g., numeric promotion, wrapper autoboxing  
-3. Operators & Decision Constructs 0 e.g., switch valid types, ++x vs. x++  
-4. Creating & Using Arrays 0 e.g., 2D array initialization, Arrays.binarySearch()  
-5. Loop Constructs 0 e.g., labeled break/continue, unreachable code  
-6. Methods & Encapsulation 0 e.g., pass-by-value references, overloading order  
-7. Inheritance 0 e.g., variable hiding vs. overriding, ClassCastException  
-8. Handling Exceptions 0 e.g., finally overrides return, checked vs. unchecked  
-9. Selected Classes from Java API 0 e.g., LocalDate immutability, String pool  
+Exam Objective Missed Count Common Trap / Personal Weak Spot
+1. Java Basics 0 e.g., package/import order, main() signatures
+2. Java Data Types 0 e.g., numeric promotion, wrapper autoboxing
+3. Operators & Decision Constructs 0 e.g., switch valid types, ++x vs. x++
+4. Creating & Using Arrays 0 e.g., 2D array initialization, Arrays.binarySearch()
+5. Loop Constructs 0 e.g., labeled break/continue, unreachable code
+6. Methods & Encapsulation 0 e.g., pass-by-value references, overloading order
+7. Inheritance 0 e.g., variable hiding vs. overriding, ClassCastException
+8. Handling Exceptions 0 e.g., finally overrides return, checked vs. unchecked
+9. Selected Classes from Java API 0 e.g., LocalDate immutability, String pool 
   
   
 2. Error Log Table (Main Workspace)  
