@@ -1,0 +1,4 @@
+using the attached book Create a weekly study plan (with dates and what daily to do) for Java 1.8 OCA certification for a period of 6 months from monday to friday to take certification exam starting from 28th december 2026.
+add also chapters and pages to follow of both books in the calendar.
+Add hints and assignments in separate file according the scheduled program.
+add a section about best practices and notes and common errors to take OCA se 8 exam and a list of reference site to pass the exam. Based on previous exam dump you can find online generate a separate file with a dump of questions and answers I could find in the exam
