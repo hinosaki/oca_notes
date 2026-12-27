@@ -1,0 +1,12 @@
+using the attached books Create a weekly study plan (with dates and what topic to do daily) for Java 1.8 OCA certification for a period of 6 months from monday to friday to take certification exam starting from 28th december 2026.
+add also chapters and pages to follow of both books in the calendar. 
+Add hints and assignments in separate file according the scheduled program.
+add a section about best practices and notes and common errors to take OCA SE 8 exam and a list of reference site to pass the exam. 
+Based on previous exam dumps you can find online generate a separate file with a dump of questions and answers I could train in the exam. 
+In the case you don't find online mocks, generate a series of plausible questions I could find in the exam.
+Generating the study plan, generate mock tests to do after every phase of the study plan. 
+Each mock test must have a minimum of 30 questions for each phase.
+Create a final mock test which covers all phases and simulate the certification exam. 
+The mock test file must have answer keys and explanations 
+
+
