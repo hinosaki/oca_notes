@@ -1,0 +1,8 @@
+﻿Phase,Dates,Topic,Books,Gate
+1,28 Dec - 15 Jan,Java Building Blocks,SG Ch.1 pp.1-50; PT Ch.1-2,"Phase 1 Mock, Fri 15 Jan"
+2,18 Jan - 5 Feb,Operators and Statements,"SG Ch.2 pp.51-100; PT Ch.3, Ch.5","Phase 2 Mock, Fri 5 Feb"
+3,8 Feb - 5 Mar,Core Java APIs,"SG Ch.3 pp.101-164; PT Ch.4, Ch.9","Phase 3 Mock, Fri 5 Mar"
+4,8 Mar - 2 Apr,"Methods, Encapsulation, Lambda",SG Ch.4 pp.165-232; PT Ch.6,"Phase 4 Mock, Fri 2 Apr"
+5,5 Apr - 30 Apr,"Class Design, Inheritance",SG Ch.5 pp.233-298; PT Ch.7,"Phase 5 Mock, Fri 30 Apr"
+6,3 May - 14 May,Exceptions,SG Ch.6 pp.299-332; PT Ch.8,"Phase 6 Mock, Fri 14 May"
+7,17 May - 25 Jun,"Integration, simulations, taper","SG essentials, App. B; PT Ch.9-10",Final Mock Mon 14 Jun; exam Mon 28 Jun
