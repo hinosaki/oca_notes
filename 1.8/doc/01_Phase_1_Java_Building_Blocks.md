@@ -6,5 +6,32 @@
 
 # Chapter 01
 
-*classes* are the basic of building blocks.  
 *building block* is a block of code.
+*classes* are the basic of building blocks. They describe the parts and characteristics building block. 
+*object* is a runtime instance of a class in memory.  
+  
+A class has 2 primary elements: *methods* and *fields*.  
+methods = functions of the class.  
+fields = variables (they containes the state of a class).  
+*members* = methods + fields  
+
+*keyword* a word with special meaning  
+  
+*public* keyword means that the class can be accessed by other classes  
+
+
+```java
+public class Animal {
+  String name;                                     
+  public String getName() {
+    return name;
+  }
+  
+  public void setName(String newName) {
+    name = newName;
+  }
+}
+
+```  
+
+public class Animal  --> the class can be accessed by other classes
