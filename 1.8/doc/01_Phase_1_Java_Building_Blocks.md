@@ -31,9 +31,11 @@ public class Animal {
     name = newName;
   }
 }
-
 ```  
+
+```text
 public class Animal --> the class can be accessed by other classes  
 String name --> the variable *name* is of type String
 public String getName() --> *public* the method can be called by other classes  
                             *void* is the return type of the class
+```
