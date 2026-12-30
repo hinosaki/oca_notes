@@ -52,18 +52,18 @@ int the declaration of the method newName is a *parameter*. the value passed is 
 // single line comment  
 
 the following is a multiline comment  
-/*
-  ..
-  ..
-  ..
+/*  
+  ..  
+  ..  
+  ..  
 */  
 
 be careful to this syntax:  
-/**
-  ..
-  ..
-  ..
-*/
+/**  
+  ..  
+  ..  
+  ..  
+*/  
   
 it's a Javadoc comment and it's formatted by Java as a JavaDoc syntax
 
