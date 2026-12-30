@@ -22,7 +22,7 @@ fields = variables (they containes the state of a class).
 
 ```java
 public class Animal {
-  String name;                                     
+  String name;
   public String getName() {
     return name;
   }
@@ -34,4 +34,8 @@ public class Animal {
 
 ```  
 
-public class Animal  --> the class can be accessed by other classes
+```mermaid
+public class Animal-->the class can be accessed by other classes
+String name-->the vlariable *name* is of type String
+public String getName()-->*public*
+```
