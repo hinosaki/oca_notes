@@ -159,7 +159,7 @@ javac Zoo element1 element2
 
 In this case args[0] is *element1* and args[1] is *element2*  
 
-in the case there are no element linke in the command:  
+in the case there are no element link in the command:  
 
 ```java
 java Zoo
